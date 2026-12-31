@@ -43,3 +43,11 @@ The repository currently contains multiple conflicting signals: a root `LICENSE`
 **Do not assume the repository is consistently licensed until the owner selects one policy and the files are reconciled.** In particular, a Creative Commons license cannot be silently narrowed by adding extra restrictions to material already offered under that license.
 
 See [LICENSING_STATUS.md](LICENSING_STATUS.md) for the conflict record.
+
+---
+
+## Portfolio and collaboration
+
+This project is part of the [Eric Wesley Axelton technology and creative portfolio](https://github.com/Axel-ton/Axelton-Lab/blob/main/PORTFOLIO.md), organized under the Get-It, Got It, Gone! LLC (GIGG LLC) business umbrella. Project maturity, implementation status, ownership, and permissions must be evaluated against the artifacts and applicable license terms; a portfolio listing is not a claim of production readiness or a blanket commercial license.
+
+For scoped technical evaluation, licensing, integration, co-development, or partnership inquiries, see [Commercial Engagement](https://github.com/Axel-ton/Axelton-Lab/blob/main/COMMERCIAL_ENGAGEMENT.md) or contact [LilTundraOfficial@proton.me](mailto:LilTundraOfficial@proton.me).
