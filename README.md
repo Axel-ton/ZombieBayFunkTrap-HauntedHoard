@@ -1,52 +1,45 @@
-# ZombieBayFunkTrap-HauntedHoard
-A proprietary sonic blueprint defining the Zombie Bay Funk Trap genre and Haunted Hoard production standard. Includes BPM maps, stem architecture, delivery rules, and licensing boundaries. Reference and study only.
-Repository: ZombieBayFunkTrap-HauntedHoard
-Zombie Bay Funk Trap — Haunted Hoard
-A production-grade genre system, sonic doctrine, and creative blueprint.
-Zombie Bay Funk Trap is a hybrid music framework fusing horrorcore, trap, industrial grit, and cinematic ambience into a repeatable, AI-ready production standard. The Haunted Hoard layer formalizes BPM ranges, stem logic, delivery cadence, watermarking, and licensing posture—designed for both human producers and machine-assisted workflows.
-This repository documents:
-Genre evolution and design intent
-Production-ready blueprints
-AI and human co-creation constraints
-Licensing and IP protection boundaries
-This is not a sample pack—it is a system.
-🔊 Core Characteristics
-Tempo: 120–150 BPM (variant-dependent)
-Mood: Horror, menace, cold luxury, undead energy
-Structure: Modular, stem-aware, automation-friendly
-Delivery: Whisper layers, growl doubles, submerged hooks
-Production DNA: Trap + horrorcore + industrial + cinematic FX
-🧬 Haunted Hoard Standard Includes
-Deterministic song structure maps
-Stem-by-stem production rules
-Embedded watermark concepts
-AI prompt constraints and safeguards
-Variant control for chopped, screwed, radio, and cinematic cuts
-/docs
-  /blueprints
-    v1-origin.md
-    v2-haunted-hoard.md
-    v3-ai-standard.md
-  /evolution
-    timeline.md
-    design-notes.md
-  /licensing
-    usage-boundaries.md
-/music
-  /reference-stems (optional, non-distributable)
-/prompts
-  ai-production-prompts.md
-README.md
-LICENSE
-🔐 Licensing
-All documentation, genre definitions, and blueprints are protected.
-License: CC BY-NC-ND 4.0 (or Custom Proprietary if applied)
-Restrictions:
-No commercial use
-No derivatives
-No AI training or redistribution without authorization
-For licensing inquiries or authorized use, contact the rights holder.
-👤 Creator
-Eric authorized Axelton
-Zombie Bay Funk Trap / Haunted Hoard
-All rights reserved.
+# Zombie Bay Funk Trap — Haunted Hoard
+
+> **Project type:** Original creative production framework and documentation  
+> **Status:** Creative specification · **Not a software product**
+
+## What it is
+
+A documented sonic framework combining trap, horrorcore, industrial texture, and cinematic ambience. Haunted Hoard organizes production direction into tempo ranges, arrangement logic, stem roles, delivery variants, watermark concepts, and human/AI co-creation constraints.
+
+## What this repository contains
+
+The current README describes:
+- Genre and production intent.
+- Tempo and mood ranges.
+- Stem-aware arrangement and delivery concepts.
+- AI prompt constraints and creative boundaries.
+- Licensing and intellectual-property guidance.
+
+The README also describes planned documentation folders. Their presence and completeness should be verified before treating them as delivered artifacts.
+
+## How to use
+
+1. Treat the blueprint as a production specification, not a sample pack or executable tool.
+2. Select the appropriate tempo and arrangement variant for a track.
+3. Document each stem's role, processing intent, and delivery format.
+4. Preserve source sessions and original exports.
+5. Record prompt versions, edits, collaborators, and asset provenance.
+6. Confirm rights for samples, voices, and third-party material before release.
+
+## Development plan
+
+1. Reconcile the README's proposed folder map with files actually present (1–2 days).
+2. Separate canonical rules from examples and experimental variants (2–3 days).
+3. Add versioned templates, stem manifests, and a production checklist (3–5 days).
+4. Review attribution, third-party assets, and licensing scope (2–4 days).
+
+**Provisional documentation release estimate:** 1–2 weeks, assuming the source materials are available and rights can be identified.
+
+## Licensing status — review required
+
+The repository currently contains multiple conflicting signals: a root `LICENSE` file, a separate CC BY-NC-ND license file, and README language describing the work as proprietary. Those grants may not express the same reuse permissions.
+
+**Do not assume the repository is consistently licensed until the owner selects one policy and the files are reconciled.** In particular, a Creative Commons license cannot be silently narrowed by adding extra restrictions to material already offered under that license.
+
+See [LICENSING_STATUS.md](LICENSING_STATUS.md) for the conflict record.
